@@ -4,7 +4,7 @@ build-backend = "maturin"
 
 [project]
 name = "pyprttl"
-version = "1.0.1"
+version = "1.0.2"
 description = "Python bindings for the prttl Turtle formatter"
 readme = "README.md"
 requires-python = ">=3.11"

@@ -1,6 +1,6 @@
 [package]
 name = "pyprttl"
-version = "1.0.0"
+version = "1.0.2"
 edition = "2024"
 description = "Python bindings for the prttl Turtle formatter"
 readme = "README.md"
@@ -14,5 +14,6 @@ name = "pyprttl"
 crate-type = ["cdylib"]
 
 [dependencies]
-prttl = { git = "https://codeberg.org/elevont/prttl", rev = "bdd8561bb72c7911b2000c83f9cc794477f91a5a" }
+# Use the 0.4.0 backport until an upstream release includes typed-literal escaping.
+prttl = { git = "https://codeberg.org/ahankinson/prttl", rev = "788c32ee21af5bbba771b8224e96bf50775db88b" }
 pyo3 = { version = "0.27", features = ["abi3-py311"] }
