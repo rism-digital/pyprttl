@@ -432,7 +432,7 @@ dependencies = [
 [[package]]
 name = "prttl"
 version = "0.4.0"
-source = "git+https://codeberg.org/elevont/prttl?rev=bdd8561bb72c7911b2000c83f9cc794477f91a5a#bdd8561bb72c7911b2000c83f9cc794477f91a5a"
+source = "git+https://codeberg.org/ahankinson/prttl?rev=788c32ee21af5bbba771b8224e96bf50775db88b#788c32ee21af5bbba771b8224e96bf50775db88b"
 dependencies = [
  "clap",
  "cli_utils_hoijui",
@@ -512,7 +512,7 @@ dependencies = [
 
 [[package]]
 name = "pyprttl"
-version = "1.0.0"
+version = "1.0.2"
 dependencies = [
  "prttl",
  "pyo3",

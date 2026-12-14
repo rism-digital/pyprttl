@@ -46,3 +46,15 @@ def test_predicate_order_preset_is_accepted():
     )
 
     assert "ex:s" in output
+
+
+def test_format_turtle_preserves_escapes_in_typed_literal():
+    literal = r'"{\"path\":\"C:\\\\tmp\"}"^^rdf:JSON'
+    source = (
+        "@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n"
+        f"<urn:subject> <urn:predicate> {literal} .\n"
+    )
+
+    output = pyprttl.format_turtle(source, canonicalize=False)
+
+    assert literal in output
